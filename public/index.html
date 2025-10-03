@@ -1,0 +1,49 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intern Simulation</title>
+  <!-- absolute paths ensure the static middleware picks them up no matter where you are -->
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- START SCREEN -->
+  <div id="start-screen">
+    <h1 id="company-name">Innovative Solutions Ltd.</h1>
+    <p id="company-type">Technology Consulting</p>
+    <input type="text" id="student-name" placeholder="Enter your name" />
+    <button id="begin-btn">Begin</button>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="game-screen" class="hidden">
+    <p id="welcome-message"></p>
+
+    <div id="character-container">
+      <!-- use default.png as the initial src -->
+      <img id="character-image" src="/default.png" alt="Character" />
+      <p id="character-role"></p>
+    </div>
+
+    <div id="question-container">
+      <p id="question-text"></p>
+      <ul id="options"></ul>
+      <button id="submit-answer">Submit Answer</button>
+    </div>
+
+    <div id="feedback-container" class="hidden">
+      <p id="feedback-text"></p>
+      <button id="next-btn">Next Question</button>
+    </div>
+
+    <div id="summary" class="hidden">
+      <h2>Complete!</h2>
+      <p>Your score: <span id="final-score"></span> / <span id="total-challenges"></span></p>
+    </div>
+  </div>
+
+  <script src="/index.js"></script>
+</body>
+</html>
